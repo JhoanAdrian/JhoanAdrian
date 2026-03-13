@@ -1,6 +1,6 @@
 <h2 align="center">Hi world 👋, I'm Adrian</h2>
 
-<h3 align="center">💻 Passionate about IT and technology | 📚 Systems Engineering Student | 🚀 Proactive and always learning | 🎧 Music lover 👤 Pronouns: He/Him | 📅 Age: 18</h3>
+<h3 align="center">💻 Passionate about IT and technology | 📚 Systems Engineering Student | 🚀 Proactive and always learning | 🎧 Music lover 👤 Pronouns: He/Him | 📅 Age: 20</h3>
 
 - 🔭 I’m currently working on **Systems Engineering student and self-learning programming.**
 - 🌱 I’m currently learning **Cybersecurity and networking|java**
